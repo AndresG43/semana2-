@@ -1,0 +1,8 @@
+En esta semana aprendi a utilizar varios comandos basicos de la terminal.
+pude crear carpetas y archivos usando comands como mkdir y touch.
+tambien aprendi amoverme entre carpetas con el comando cd.
+el comando ls me ayudo a ver los archivos que tenia guardados.
+con pwd aprendi a identificar la ubicacion en la que estaba trabajando.
+aprendi a organizar mejor mis archivos y actividades.
+ademas.comprendi la importancia de la terminal en los sistemas operativos.
+considero que fue una practica muy util e interesante para mi aprendizaje 

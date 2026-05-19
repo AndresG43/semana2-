@@ -1,0 +1,4 @@
+1-B- Ejecutar comandos para interactuar con el sistema.
+2-B-Muestra la ubicación actual dentro del sistema de carpetas 
+3-C- ls 
+4-B-mkdir
